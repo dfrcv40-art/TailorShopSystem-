@@ -1,0 +1,5 @@
+orderId,type,fabricType,metres,pricePerMetre,alterationTotal,extra1,extra2
+ORD-101,Dishdasha,Cotton,3.5,8000,0,Classic,false
+ORD-102,Suit,Wool,4.0,15000,5000,true,2
+ORD-103,Abaya,Crepe,4.5,10000,0,LIGHT,NONE
+ORD-104,Dishdasha,Linen,3.2,9000,3000,Embroidered,true
