@@ -57,14 +57,14 @@ public class Main {
     }
 
     private static void addCustomerFlow(TailorShop shop, Scanner scanner) throws InvalidMeasurementException {
+        System.out.print("ID: ");
+        String id = scanner.nextLine().trim();
         System.out.print("Name: ");
         String name = scanner.nextLine();
         System.out.print("Phone: ");
         String phone = scanner.nextLine();
-        System.out.print("Notes: ");
-        String notes = scanner.nextLine();
 
-        Customer c = new Customer(name, phone, notes);
+        Customer c = new Customer(id,name,phone);
 
         double length = readDouble(scanner, "Length: ");
         double chest = readDouble(scanner, "Chest: ");
@@ -73,6 +73,7 @@ public class Main {
         double sleeve = readDouble(scanner, "Sleeve: ");
 
         Measurements m = new Measurements(c, length, chest, waist, shoulder, sleeve);
+        c.setMeasurements(m);
         shop.addCustomer(c);
         System.out.println("Saved customer: " + c + " | " + m);
     }
